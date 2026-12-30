@@ -1,0 +1,6 @@
+{
+  "name": "Concept Fitness",
+  "description": "Mobile-first concept website for Concept Fitness in Pritm Nagar featuring an interactive 3D dumbbell, strength, aerobics, and yoga programs, and a goal-to-class finder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Concept Fitness — Strength, Aerobics &amp; Yoga in Pritm Nagar</title>
+    <meta
+      name="description"
+      content="Concept Fitness at 175-L, Post Office Rd, above PNB, Pritm Nagar. Strength, aerobics, and yoga with good equipment and hands-on trainers. Mon–Sat, 6am–10:30pm."
+    />
+    <meta property="og:title" content="Concept Fitness — Pritm Nagar" />
+    <meta
+      property="og:description"
+      content="Strength, aerobics, and yoga in Pritm Nagar. Rated 4.6 from 74 Google reviews. Open Mon–Sat 6am–10:30pm."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080908" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar" id="topbar">
+      <a href="#top" class="brand" aria-label="Concept Fitness Home">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="7" width="3.5" height="10" rx="0.8" fill="#C6FF00" />
+          <rect x="6.5" y="4.5" width="3" height="15" rx="0.8" fill="#F4F6F0" />
+          <rect x="9.5" y="10.5" width="5" height="3" fill="#9CA396" />
+          <rect x="14.5" y="4.5" width="3" height="15" rx="0.8" fill="#F4F6F0" />
+          <rect x="18.5" y="7" width="3.5" height="10" rx="0.8" fill="#C6FF00" />
+        </svg>
+        <span class="brand-text">Concept Fitness</span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="#offer">Offer</a>
+        <a href="#why">Why Us</a>
+        <a href="#goals">Goal Finder</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <button type="button" class="btn btn-primary btn-compact" data-action="open-trial" data-magnetic>
+        Ask for a trial
+      </button>
+
+      <div class="read-progress" aria-hidden="true">
+        <span class="read-progress-fill" id="read-progress-fill"></span>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO: Full-viewport architectural 3D studio scene -->
+      <section class="hero" id="hero" aria-label="Concept Fitness hero">
+        <div class="hero-stage" aria-hidden="true">
+          <div class="hero-backdrop-glow"></div>
+          <div class="hero-canvas-wrap" id="hero-canvas-wrap" data-testid="hero-3d-wrap"></div>
+
+          <!-- Static SVG fallback shown only if WebGL fails or is unavailable -->
+          <div class="hero-fallback" id="hero-fallback" hidden>
+            <svg viewBox="0 0 460 270" class="fallback-svg" role="img" aria-label="Exploded dumbbell architectural illustration">
+              <defs>
+                <linearGradient id="fbSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ecefe9" />
+                  <stop offset="48%" stop-color="#8b9286" />
+                  <stop offset="100%" stop-color="#2c302b" />
+                </linearGradient>
+                <linearGradient id="fbPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#30342f" />
+                  <stop offset="100%" stop-color="#111310" />
+                </linearGradient>
+              </defs>
+              <line x1="20" y1="226" x2="440" y2="226" stroke="rgba(244,246,240,0.16)" stroke-width="1" />
+              <line x1="88" y1="226" x2="372" y2="226" stroke="#c6ff00" stroke-width="1.5" stroke-opacity="0.6" />
+              <line x1="20" y1="126" x2="440" y2="126" stroke="#c6ff00" stroke-opacity="0.24" stroke-dasharray="4 6" />
+              <rect x="168" y="117" width="124" height="18" rx="3" fill="url(#fbSteel)" />
+              <rect x="192" y="115" width="76" height="22" rx="2" fill="#464b44" stroke="#9ca396" stroke-width="0.6" />
+              <rect x="112" y="119" width="56" height="14" rx="2" fill="url(#fbSteel)" />
+              <rect x="136" y="66" width="22" height="120" rx="4" fill="url(#fbPlate)" stroke="#c6ff00" stroke-width="1.2" />
+              <rect x="102" y="80" width="18" height="92" rx="3" fill="url(#fbPlate)" stroke="#62685f" stroke-width="1" />
+              <rect x="72" y="92" width="16" height="68" rx="3" fill="url(#fbPlate)" stroke="#62685f" stroke-width="1" />
+              <rect x="44" y="106" width="14" height="40" rx="2.5" fill="#c6ff00" />
+              <rect x="292" y="119" width="56" height="14" rx="2" fill="url(#fbSteel)" />
+              <rect x="302" y="66" width="22" height="120" rx="4" fill="url(#fbPlate)" stroke="#c6ff00" stroke-width="1.2" />
+              <rect x="340" y="80" width="18" height="92" rx="3" fill="url(#fbPlate)" stroke="#62685f" stroke-width="1" />
+              <rect x="372" y="92" width="16" height="68" rx="3" fill="url(#fbPlate)" stroke="#62685f" stroke-width="1" />
+              <rect x="402" y="106" width="14" height="40" rx="2.5" fill="#c6ff00" />
+            </svg>
+          </div>
+
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-copy" id="hero-copy">
+            <p class="hero-meta hero-anim">
+              <span>Pritm Nagar</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Mon–Sat 6am–10:30pm</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span class="tabular">4.6 on Google (74)</span>
+            </p>
+
+            <h1 class="hero-title">
+              <span class="line-mask"><span class="line-inner">Built for real</span></span>
+              <span class="line-mask"><span class="line-inner text-lime">training.</span></span>
+            </h1>
+
+            <p class="hero-sub hero-anim">
+              Strength, aerobics, and yoga above PNB on Post Office Road—with solid equipment and hands-on trainers on the floor.
+            </p>
+
+            <div class="hero-actions hero-anim">
+              <button type="button" class="btn btn-primary" data-action="open-trial" data-magnetic>
+                <span>Ask for a trial</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <a href="tel:+919888568831" class="btn btn-ghost">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M3.2 2.4h2.5l1.2 3-1.4 1.1a8.6 8.6 0 0 0 4 4l1.1-1.4 3 1.2v2.5c0 .7-.6 1.2-1.3 1.2C6.4 14 2 9.6 2 3.7c0-.7.5-1.3 1.2-1.3Z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>Call</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-bottom-hint hero-anim">
+            <span class="hint-text">Drag to spin · Scroll to disassemble</span>
+            <div class="scroll-track" aria-hidden="true">
+              <span class="scroll-fill" id="hero-scroll-fill"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIET ARCHITECTURAL FACT STRIP (100% honest facts only) -->
+      <div class="marquee" aria-label="Club overview">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Strength</span><span class="dot" aria-hidden="true">·</span>
+            <span>Aerobics</span><span class="dot" aria-hidden="true">·</span>
+            <span>Yoga</span><span class="dot" aria-hidden="true">·</span>
+            <span>Good equipment</span><span class="dot" aria-hidden="true">·</span>
+            <span>Hands-on trainers</span><span class="dot" aria-hidden="true">·</span>
+            <span class="tabular">Mon–Sat 6am–10:30pm</span><span class="dot" aria-hidden="true">·</span>
+            <span class="tabular">4.6 from 74 on Google</span><span class="dot" aria-hidden="true">·</span>
+            <span>175-L Post Office Rd, above PNB</span><span class="dot" aria-hidden="true">·</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Strength</span><span class="dot">·</span>
+            <span>Aerobics</span><span class="dot">·</span>
+            <span>Yoga</span><span class="dot">·</span>
+            <span>Good equipment</span><span class="dot">·</span>
+            <span>Hands-on trainers</span><span class="dot">·</span>
+            <span class="tabular">Mon–Sat 6am–10:30pm</span><span class="dot">·</span>
+            <span class="tabular">4.6 from 74 on Google</span><span class="dot">·</span>
+            <span>175-L Post Office Rd, above PNB</span><span class="dot">·</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WHAT WE OFFER: Tactile Architectural 3D Tilt Cards -->
+      <section class="section offer-section" id="offer" aria-labelledby="offer-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">What we offer</p>
+            <h2 id="offer-heading" class="section-title">Three ways to train under one roof.</h2>
+            <p class="section-lead">
+              Every session is backed by dependable equipment and coaches who stay hands-on with your form.
+            </p>
+          </div>
+
+          <div class="offer-grid">
+            <!-- Card 1: Strength -->
+            <article class="tilt-card tilt-card--wide reveal" data-tilt data-discipline="strength">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <div class="tilt-inner">
+                <div class="card-top-row">
+                  <span class="card-index tabular">01</span>
+                  <span class="card-meta">Free weights &amp; resistance</span>
+                </div>
+
+                <div class="card-art" aria-hidden="true">
+                  <svg viewBox="0 0 320 96" class="discipline-svg">
+                    <line x1="16" y1="48" x2="304" y2="48" stroke="rgba(244,246,240,0.16)" stroke-width="1.5" class="draw-line" />
+                    <rect x="44" y="14" width="16" height="68" rx="2" fill="#171a16" stroke="#C6FF00" stroke-width="1.4" class="draw-shape" />
+                    <rect x="66" y="25" width="12" height="46" rx="2" fill="#171a16" stroke="rgba(220,223,214,0.42)" stroke-width="1.2" class="draw-shape" />
+                    <rect x="84" y="34" width="10" height="28" rx="1.5" fill="#C6FF00" class="plate-accent" />
+                    <rect x="128" y="42" width="64" height="12" rx="1.5" fill="rgba(244,246,240,0.08)" stroke="rgba(220,223,214,0.36)" stroke-width="1" />
+                    <rect x="226" y="34" width="10" height="28" rx="1.5" fill="#C6FF00" class="plate-accent" />
+                    <rect x="242" y="25" width="12" height="46" rx="2" fill="#171a16" stroke="rgba(220,223,214,0.42)" stroke-width="1.2" class="draw-shape" />
+                    <rect x="260" y="14" width="16" height="68" rx="2" fill="#171a16" stroke="#C6FF00" stroke-width="1.4" class="draw-shape" />
+                  </svg>
+                </div>
+
+                <div class="card-copy">
+                  <h3>Strength</h3>
+                  <p>
+                    Structured lifting for muscle, stability, and measurable progression. Built around solid equipment with trainers guiding your setup and reps.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Aerobics -->
+            <article class="tilt-card reveal" data-tilt data-discipline="aerobics">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <div class="tilt-inner">
+                <div class="card-top-row">
+                  <span class="card-index tabular">02</span>
+                  <span class="card-meta">Energy &amp; stamina</span>
+                </div>
+
+                <div class="card-art" aria-hidden="true">
+                  <svg viewBox="0 0 220 96" class="discipline-svg">
+                    <path
+                      d="M10 60 L36 60 L50 34 L66 74 L84 18 L102 68 L118 42 L136 60 L154 60 L168 28 L184 66 L198 46 L210 46"
+                      fill="none"
+                      stroke="#C6FF00"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="draw-line"
+                    />
+                    <path
+                      d="M10 60 L210 60"
+                      stroke="rgba(244,246,240,0.14)"
+                      stroke-width="1"
+                      stroke-dasharray="3 5"
+                    />
+                  </svg>
+                </div>
+
+                <div class="card-copy">
+                  <h3>Aerobics</h3>
+                  <p>
+                    Up-tempo movement sessions built to raise your heart rate, sharpen coordination, and keep cardio consistent through the week.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Yoga -->
+            <article class="tilt-card reveal" data-tilt data-discipline="yoga">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <div class="tilt-inner">
+                <div class="card-top-row">
+                  <span class="card-index tabular">03</span>
+                  <span class="card-meta">Mobility &amp; breath</span>
+                </div>
+
+                <div class="card-art" aria-hidden="true">
+                  <svg viewBox="0 0 220 96" class="discipline-svg">
+                    <circle cx="110" cy="48" r="35" fill="none" stroke="rgba(244,246,240,0.16)" stroke-width="1.2" />
+                    <circle cx="110" cy="48" r="23" fill="none" stroke="#C6FF00" stroke-width="1.6" stroke-dasharray="108 36" stroke-linecap="round" />
+                    <circle cx="110" cy="48" r="8" fill="none" stroke="rgba(220,223,214,0.6)" stroke-width="1.2" />
+                    <line x1="58" y1="48" x2="162" y2="48" stroke="rgba(198,255,0,0.34)" stroke-width="1" />
+                    <line x1="110" y1="8" x2="110" y2="88" stroke="rgba(244,246,240,0.12)" stroke-width="1" />
+                  </svg>
+                </div>
+
+                <div class="card-copy">
+                  <h3>Yoga</h3>
+                  <p>
+                    Focused stretching, balance, and breathwork to open tight joints, recover between heavy days, and stay steady on your feet.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY PEOPLE CHOOSE US -->
+      <section class="section why-section" id="why" aria-labelledby="why-heading">
+        <div class="container">
+          <div class="why-layout">
+            <div class="why-rating-block reveal">
+              <p class="eyebrow">Why people choose us</p>
+              <h2 id="why-heading" class="sr-only">Google rating and reasons members train here</h2>
+              <div class="rating-display">
+                <span class="rating-number tabular" id="rating-counter" data-target="4.6">4.6</span>
+                <div class="rating-meta">
+                  <span class="rating-scale">out of 5 on Google</span>
+                  <span class="rating-count tabular">From <strong id="reviews-counter" data-target="74">74</strong> reviews</span>
+                </div>
+              </div>
+
+              <!-- 5-segment architectural rating scale reflecting 4.6 / 5 -->
+              <div class="rating-segments" id="rating-bar-fill" aria-hidden="true">
+                <span class="seg"><i style="--fill: 1"></i></span>
+                <span class="seg"><i style="--fill: 1"></i></span>
+                <span class="seg"><i style="--fill: 1"></i></span>
+                <span class="seg"><i style="--fill: 1"></i></span>
+                <span class="seg"><i style="--fill: 0.6"></i></span>
+              </div>
+
+              <p class="why-note">
+                No hype or invented numbers—just consistent local feedback from members training at Concept Fitness.
+              </p>
+            </div>
+
+            <div class="why-pillars">
+              <div class="pillar-row reveal">
+                <span class="pillar-num tabular" data-parallax-num>01</span>
+                <div>
+                  <h3>Good equipment</h3>
+                  <p>Reliable machines and free-weight stations kept ready for daily strength and conditioning work.</p>
+                </div>
+              </div>
+
+              <div class="pillar-row reveal">
+                <span class="pillar-num tabular" data-parallax-num>02</span>
+                <div>
+                  <h3>Hands-on trainers</h3>
+                  <p>Coaches actively watch form, adjust loads, and keep beginners and regulars moving safely.</p>
+                </div>
+              </div>
+
+              <div class="pillar-row reveal">
+                <span class="pillar-num tabular" data-parallax-num>03</span>
+                <div>
+                  <h3>Early morning to late night</h3>
+                  <p>Open <span class="tabular">Mon–Sat, 6am–10:30pm</span>—easy to fit around work, college, or family hours.</p>
+                </div>
+              </div>
+
+              <div class="pillar-row reveal">
+                <span class="pillar-num tabular" data-parallax-num>04</span>
+                <div>
+                  <h3>Strength, cardio, and calm in one place</h3>
+                  <p>Switch between lifting, aerobics, and yoga without juggling separate studios across town.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIGNATURE INTERACTIVE FEATURE: Goal-to-Class Finder -->
+      <section class="section goals-section" id="goals" aria-labelledby="goals-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Goal finder</p>
+            <h2 id="goals-heading" class="section-title">Pick your goal. See what fits.</h2>
+            <p class="section-lead">
+              Tap what you want most right now to see which Concept Fitness classes line up best.
+            </p>
+          </div>
+
+          <div class="goal-finder reveal" id="goal-finder">
+            <div class="goal-selector" role="tablist" aria-label="Choose a training goal">
+              <button
+                type="button"
+                role="tab"
+                class="goal-tab is-active"
+                aria-selected="true"
+                aria-controls="goal-panel"
+                id="tab-strength"
+                data-goal="strength"
+              >
+                <span class="goal-tab-num tabular">01</span>
+                <span class="goal-tab-label">Build strength</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="goal-tab"
+                aria-selected="false"
+                aria-controls="goal-panel"
+                id="tab-stamina"
+                data-goal="stamina"
+              >
+                <span class="goal-tab-num tabular">02</span>
+                <span class="goal-tab-label">Boost stamina</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="goal-tab"
+                aria-selected="false"
+                aria-controls="goal-panel"
+                id="tab-flexibility"
+                data-goal="flexibility"
+              >
+                <span class="goal-tab-num tabular">03</span>
+                <span class="goal-tab-label">Mobility &amp; calm</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="goal-tab"
+                aria-selected="false"
+                aria-controls="goal-panel"
+                id="tab-balanced"
+                data-goal="balanced"
+              >
+                <span class="goal-tab-num tabular">04</span>
+                <span class="goal-tab-label">Balanced routine</span>
+              </button>
+            </div>
+
+            <div
+              class="goal-panel"
+              id="goal-panel"
+              role="tabpanel"
+              aria-labelledby="tab-strength"
+              aria-live="polite"
+            >
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+
+              <div class="goal-result-copy">
+                <p class="goal-fit-kicker" id="goal-kicker">Best fit</p>
+                <h3 class="goal-result-title" id="goal-title">Strength</h3>
+                <p class="goal-result-desc" id="goal-desc">
+                  Focus on progressive free-weight and resistance sessions with hands-on trainers guiding your form, setup, and safe progression.
+                </p>
+
+                <div class="goal-breakdown" aria-label="Suggested weekly focus">
+                  <div class="focus-row">
+                    <span class="focus-name">Strength</span>
+                    <div class="focus-track"><span class="focus-bar" id="bar-strength"></span></div>
+                    <span class="focus-level" id="lvl-strength">Primary</span>
+                  </div>
+                  <div class="focus-row">
+                    <span class="focus-name">Aerobics</span>
+                    <div class="focus-track"><span class="focus-bar" id="bar-aerobics"></span></div>
+                    <span class="focus-level" id="lvl-aerobics">Light</span>
+                  </div>
+                  <div class="focus-row">
+                    <span class="focus-name">Yoga</span>
+                    <div class="focus-track"><span class="focus-bar" id="bar-yoga"></span></div>
+                    <span class="focus-level" id="lvl-yoga">Recovery</span>
+                  </div>
+                </div>
+
+                <div class="goal-next-row">
+                  <p class="goal-tip" id="goal-tip">
+                    Suggested pairing: add Yoga for hip and shoulder mobility between lifting days.
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="goal-trial-btn"
+                    data-action="open-trial"
+                    data-goal-preset="strength"
+                    data-magnetic
+                  >
+                    <span>Ask for a trial</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISIT US -->
+      <section class="section visit-section" id="visit" aria-labelledby="visit-heading">
+        <div class="container">
+          <div class="visit-layout">
+            <div class="visit-info reveal">
+              <p class="eyebrow">Visit us</p>
+              <h2 id="visit-heading" class="section-title">Right above PNB on Post Office Road.</h2>
+
+              <dl class="visit-details">
+                <div class="visit-row">
+                  <dt>Address</dt>
+                  <dd>175-L, Post Office Rd, above PNB, Pritm Nagar</dd>
+                </div>
+                <div class="visit-row">
+                  <dt>Hours</dt>
+                  <dd class="tabular">Mon–Sat · 6am–10:30pm</dd>
+                </div>
+                <div class="visit-row">
+                  <dt>Phone</dt>
+                  <dd>
+                    <a href="tel:+919888568831" class="inline-link tabular">98885 68831</a>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="visit-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Concept+Fitness+175-L+Post+Office+Rd+above+PNB+Pritm+Nagar"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  data-magnetic
+                >
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M8 1.8a4.2 4.2 0 0 0-4.2 4.2c0 3 4.2 8.2 4.2 8.2s4.2-5.2 4.2-8.2A4.2 4.2 0 0 0 8 1.8Z" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="8" cy="6" r="1.4" fill="currentColor" />
+                  </svg>
+                  <span>Directions</span>
+                </a>
+
+                <a href="tel:+919888568831" class="btn btn-ghost">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path
+                      d="M3.2 2.4h2.5l1.2 3-1.4 1.1a8.6 8.6 0 0 0 4 4l1.1-1.4 3 1.2v2.5c0 .7-.6 1.2-1.3 1.2C6.4 14 2 9.6 2 3.7c0-.7.5-1.3 1.2-1.3Z"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>Call</span>
+                </a>
+
+                <button type="button" class="btn btn-ghost" data-action="open-trial">
+                  <span>Ask for a trial</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Architectural schematic location diagram (no fake map tiles or API key) -->
+            <div class="visit-map-card reveal" aria-label="Landmark diagram for Concept Fitness">
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <svg viewBox="0 0 420 310" class="map-svg" aria-hidden="true">
+                <rect width="420" height="310" fill="#0d0f0c" />
+                <!-- Fine blueprint grid -->
+                <g stroke="rgba(244,246,240,0.055)" stroke-width="1">
+                  <line x1="0" y1="62" x2="420" y2="62" />
+                  <line x1="0" y1="124" x2="420" y2="124" />
+                  <line x1="0" y1="186" x2="420" y2="186" />
+                  <line x1="0" y1="248" x2="420" y2="248" />
+                  <line x1="84" y1="0" x2="84" y2="310" />
+                  <line x1="168" y1="0" x2="168" y2="310" />
+                  <line x1="252" y1="0" x2="252" y2="310" />
+                  <line x1="336" y1="0" x2="336" y2="310" />
+                </g>
+
+                <!-- Adjacent building footprints -->
+                <rect x="64" y="72" width="66" height="44" rx="2" fill="#141713" stroke="rgba(244,246,240,0.09)" />
+                <rect x="268" y="202" width="78" height="48" rx="2" fill="#141713" stroke="rgba(244,246,240,0.09)" />
+                <rect x="74" y="236" width="58" height="34" rx="2" fill="#141713" stroke="rgba(244,246,240,0.09)" />
+
+                <!-- Cross street -->
+                <path d="M 164 16 L 214 294" fill="none" stroke="rgba(244,246,240,0.11)" stroke-width="12" stroke-linecap="round" />
+
+                <!-- Post Office Rd arterial -->
+                <path d="M 24 226 L 146 210 L 244 134 L 396 112" fill="none" stroke="#181c17" stroke-width="26" stroke-linecap="round" />
+                <path d="M 24 226 L 146 210 L 244 134 L 396 112" fill="none" stroke="rgba(244,246,240,0.16)" stroke-width="24" stroke-linecap="round" />
+                <path d="M 24 226 L 146 210 L 244 134 L 396 112" fill="none" stroke="#C6FF00" stroke-width="1.4" stroke-dasharray="8 8" stroke-opacity="0.72" />
+
+                <!-- Landmark building block (PNB + Concept Fitness above) -->
+                <rect x="172" y="132" width="64" height="50" rx="3" fill="#1b1f1a" stroke="#C6FF00" stroke-width="1.4" />
+                <circle cx="204" cy="157" r="46" fill="rgba(198,255,0,0.04)" stroke="rgba(198,255,0,0.22)" />
+                <circle cx="204" cy="157" r="24" fill="rgba(198,255,0,0.11)" stroke="rgba(198,255,0,0.5)" />
+                <circle cx="204" cy="157" r="6" fill="#C6FF00" />
+                <line x1="204" y1="118" x2="204" y2="128" stroke="#C6FF00" stroke-width="1.2" />
+
+                <!-- Compass tick top-right -->
+                <g transform="translate(382, 34)" stroke="rgba(244,246,240,0.42)" fill="none">
+                  <circle cx="0" cy="0" r="12" stroke-width="1" />
+                  <path d="M0 -8 L3 2 L0 0 L-3 2 Z" fill="#C6FF00" stroke="none" />
+                </g>
+
+                <!-- Crisp non-overlapping architectural labels -->
+                <text x="204" y="80" text-anchor="middle" fill="#F4F6F0" font-family="Antonio, sans-serif" font-size="19" letter-spacing="0.05em">CONCEPT FITNESS</text>
+                <text x="204" y="97" text-anchor="middle" fill="#9CA396" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="500">Pritm Nagar</text>
+                <text x="204" y="218" text-anchor="middle" fill="#C6FF00" font-family="DM Sans, sans-serif" font-size="12" font-weight="600">175-L · Above PNB</text>
+                <text x="328" y="156" text-anchor="middle" fill="#A9B0A2" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="500">Post Office Rd</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-brand">Concept Fitness</span>
+        <span class="footer-note">Concept demo, not the official website</span>
+      </div>
+    </footer>
+
+    <!-- Fixed Bottom WhatsApp Bar -->
+    <div class="whatsapp-dock" aria-label="Quick WhatsApp contact">
+      <a
+        href="https://wa.me/919888568831?text=Hi%20Concept%20Fitness%2C%20I%E2%80%99d%20like%20to%20ask%20about%20a%20trial%20session."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp-btn"
+        id="fixed-whatsapp-btn"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M9.4 8.9c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3l-1.6-.8c-.2-.1-.4-.1-.6.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5.3-.5c.1-.2 0-.3 0-.4l-.7-1.8Z"
+            fill="currentColor"
+          />
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+
+    <!-- Trial Request Modal -->
+    <dialog class="trial-dialog" id="trial-dialog" aria-labelledby="trial-dialog-title">
+      <div class="dialog-sheet">
+        <div class="dialog-head">
+          <div>
+            <p class="eyebrow">Trial inquiry</p>
+            <h2 id="trial-dialog-title">Ask for a trial</h2>
+          </div>
+          <button type="button" class="dialog-close" data-action="close-trial" aria-label="Close trial inquiry">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <form class="dialog-form" id="trial-form" novalidate>
+          <div class="field">
+            <label for="trial-name">Your name</label>
+            <input
+              id="trial-name"
+              name="name"
+              type="text"
+              placeholder="e.g. Rohan"
+              autocomplete="given-name"
+              maxlength="60"
+            />
+            <span class="field-error" id="trial-name-error" role="alert"></span>
+          </div>
+
+          <fieldset class="field">
+            <legend>Goal</legend>
+            <div class="choice-row" id="trial-goal-choices">
+              <label class="choice-item">
+                <input type="radio" name="goal" value="strength" checked />
+                <span>Build strength</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="goal" value="stamina" />
+                <span>Boost stamina</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="goal" value="flexibility" />
+                <span>Mobility &amp; calm</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="goal" value="balanced" />
+                <span>Balanced routine</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Preferred time (Mon–Sat)</legend>
+            <div class="choice-row choice-row--3">
+              <label class="choice-item">
+                <input type="radio" name="time" value="Morning (6am–10am)" checked />
+                <span>Morning</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="time" value="Midday (10am–5pm)" />
+                <span>Midday</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="time" value="Evening (5pm–10:30pm)" />
+                <span>Evening</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="preview-box" aria-live="polite">
+            <span class="preview-label">Message preview</span>
+            <p class="preview-text" id="trial-preview"></p>
+          </div>
+
+          <div class="dialog-actions">
+            <a
+              href="https://wa.me/919888568831"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-full"
+              id="trial-whatsapp-link"
+            >
+              <span>WhatsApp</span>
+            </a>
+            <a href="tel:+919888568831" class="btn btn-ghost btn-full">
+              <span>Call</span>
+            </a>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
